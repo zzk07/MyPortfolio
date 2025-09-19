@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <title>Моє Портфоліо</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-md navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">Моє Портфоліо</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#main-navigation" aria-controls="main-navigation" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="main-navigation">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Головна</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#portfolio">Портфоліо</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Контакти</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header header container-fluid" id="home">
+        <div class="overlay"></div>
+        <div class="description">
+            <h1>Ласкаво просимо до мого портфоліо!</h1>
+            <p>Я веб-розробник з досвідом створення сучасних та адаптивних веб-сайтів. 
+               Спеціалізуюся на frontend розробці з використанням HTML, CSS, JavaScript та Bootstrap.</p>
+            <button class="btn btn-outline-secondary btn-lg">Дізнатися більше!</button>
+        </div>
+    </header>
+
+    <div class="container features" id="portfolio">
+        <div class="row">
+            <div class="col-lg-4 col-md-4 col-sm-12">
+                <h3 class="feature-title">RecipeFinder</h3>
+                <p>Веб-додаток для пошуку рецептів з використанням API. Дозволяє користувачам знаходити рецепти за назвою, 
+                   інгредієнтами та категоріями. Включає детальну інформацію про страви, час приготування та складність.</p>
+                <a href="https://zzk07.github.io/RecipeFinder/" target="_blank" class="btn btn-outline-primary btn-sm">Переглянути проект</a>
+            </div>
+            <div class="col-lg-4 col-md-4 col-sm-12">
+                <h3 class="feature-title">Інтернет-магазин</h3>
+                <p>Повнофункціональний інтернет-магазин з сучасним дизайном. Включає каталог товарів, кошик покупок, 
+                   систему реєстрації та авторизації, адміністративну панель та адаптивний дизайн для всіх пристроїв.</p>
+                <a href="https://zzk07.github.io/Lab-4/" target="_blank" class="btn btn-outline-primary btn-sm">Переглянути проект</a>
+            </div>
+            <div class="col-lg-4 col-md-4 col-sm-12">
+                <h3 class="feature-title">Портфоліо сайт</h3>
+                <p>Сучасний адаптивний сайт-портфоліо з використанням Bootstrap 5. Включає навігацію, секції проектів, 
+                   контактну форму та footer. Повністю адаптивний дизайн для всіх пристроїв.</p>
+                <a href="#" class="btn btn-outline-primary btn-sm">Поточний проект</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="container features" id="contact">
+        <div class="row">
+            <div class="col-lg-8 col-md-8 col-sm-12">
+                <h3 class="feature-title">Зв'язатися зі мною</h3>
+                <div class="form-group">
+                    <input type="text" class="form-control" placeholder="Ваше ім'я" name="name">
+                </div>
+                <div class="form-group">
+                    <input type="email" class="form-control" placeholder="Email адреса" name="email">
+                </div>
+                <div class="form-group">
+                    <textarea class="form-control" rows="4" placeholder="Ваше повідомлення"></textarea>
+                </div>
+                <input type="submit" class="btn btn-secondary btn-block" value="Надіслати" name="submit">
+            </div>
+            <div class="col-lg-4 col-md-4 col-sm-12">
+                <h3 class="feature-title">Контактна інформація</h3>
+                <p><strong>Email:</strong> unhurian.nikolai@chnu.edu.ua</p>
+                <p><strong>Телефон:</strong> +380 99 28 77 929</p>
+                <p><strong>Адреса:</strong> Чернівці, Україна</p>
+                <p><strong>GitHub:</strong> https://github.com/zzk07</p>
+            </div>
+        </div>
+    </div>
+
+
+    <footer class="page-footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 col-md-8 col-sm-12">
+                    <h6 class="text-uppercase font-weight-bold">Додаткова інформація</h6>
+                    <p>Я займаюся веб-розробкою. Спеціалізуюся на створенні 
+                       сучасних, адаптивних та користувацьких веб-сайтів.</p>
+                    <p>Маю досвід роботи з різними технологіями: HTML5, CSS3, JavaScript, 
+                       Bootstrap, та багатьма іншими.</p>
+                </div>
+                <div class="col-lg-4 col-md-4 col-sm-12">
+                    <h6 class="text-uppercase font-weight-bold">Контакти</h6>
+                    <p>Чернівці, Україна<br/>
+                       unhurian.nikolai@chnu.edu.ua<br/>
+                       +380 99 28 77 929<br/>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>
